@@ -1,0 +1,2488 @@
+{
+  "profile_id": "default",
+  "template": "forgery-handwriting-v1",
+  "source_manifest": "examples/handwriting-template.manifest.json",
+  "scans": [
+    "examples/filled-handwriting-page-1.jpg",
+    "examples/filled-handwriting-page-2.jpg"
+  ],
+  "threshold": 145,
+  "padding": 6,
+  "glyph_count": 309,
+  "skipped_count": 0,
+  "glyphs": [
+    {
+      "field_id": "p1_uppercase_001",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "A",
+      "path": "glyphs/uppercase/a/a_001.png",
+      "ink_pixels": 268
+    },
+    {
+      "field_id": "p1_uppercase_002",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "B",
+      "path": "glyphs/uppercase/b/b_001.png",
+      "ink_pixels": 286
+    },
+    {
+      "field_id": "p1_uppercase_003",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "C",
+      "path": "glyphs/uppercase/c/c_001.png",
+      "ink_pixels": 162
+    },
+    {
+      "field_id": "p1_uppercase_004",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "D",
+      "path": "glyphs/uppercase/d/d_001.png",
+      "ink_pixels": 225
+    },
+    {
+      "field_id": "p1_uppercase_005",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "E",
+      "path": "glyphs/uppercase/e/e_001.png",
+      "ink_pixels": 174
+    },
+    {
+      "field_id": "p1_uppercase_006",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "F",
+      "path": "glyphs/uppercase/f/f_001.png",
+      "ink_pixels": 154
+    },
+    {
+      "field_id": "p1_uppercase_007",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "G",
+      "path": "glyphs/uppercase/g/g_001.png",
+      "ink_pixels": 198
+    },
+    {
+      "field_id": "p1_uppercase_008",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "H",
+      "path": "glyphs/uppercase/h/h_001.png",
+      "ink_pixels": 219
+    },
+    {
+      "field_id": "p1_uppercase_009",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "I",
+      "path": "glyphs/uppercase/i/i_001.png",
+      "ink_pixels": 178
+    },
+    {
+      "field_id": "p1_uppercase_010",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "J",
+      "path": "glyphs/uppercase/j/j_001.png",
+      "ink_pixels": 146
+    },
+    {
+      "field_id": "p1_uppercase_011",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "K",
+      "path": "glyphs/uppercase/k/k_001.png",
+      "ink_pixels": 170
+    },
+    {
+      "field_id": "p1_uppercase_012",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "L",
+      "path": "glyphs/uppercase/l/l_001.png",
+      "ink_pixels": 122
+    },
+    {
+      "field_id": "p1_uppercase_013",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "M",
+      "path": "glyphs/uppercase/m/m_001.png",
+      "ink_pixels": 198
+    },
+    {
+      "field_id": "p1_uppercase_014",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "N",
+      "path": "glyphs/uppercase/n/n_001.png",
+      "ink_pixels": 202
+    },
+    {
+      "field_id": "p1_uppercase_015",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "O",
+      "path": "glyphs/uppercase/o/o_001.png",
+      "ink_pixels": 206
+    },
+    {
+      "field_id": "p1_uppercase_016",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "P",
+      "path": "glyphs/uppercase/p/p_001.png",
+      "ink_pixels": 186
+    },
+    {
+      "field_id": "p1_uppercase_017",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Q",
+      "path": "glyphs/uppercase/q/q_001.png",
+      "ink_pixels": 216
+    },
+    {
+      "field_id": "p1_uppercase_018",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "R",
+      "path": "glyphs/uppercase/r/r_001.png",
+      "ink_pixels": 239
+    },
+    {
+      "field_id": "p1_uppercase_019",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "S",
+      "path": "glyphs/uppercase/s/s_001.png",
+      "ink_pixels": 140
+    },
+    {
+      "field_id": "p1_uppercase_020",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "T",
+      "path": "glyphs/uppercase/t/t_001.png",
+      "ink_pixels": 145
+    },
+    {
+      "field_id": "p1_uppercase_021",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "U",
+      "path": "glyphs/uppercase/u/u_001.png",
+      "ink_pixels": 154
+    },
+    {
+      "field_id": "p1_uppercase_022",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "V",
+      "path": "glyphs/uppercase/v/v_001.png",
+      "ink_pixels": 138
+    },
+    {
+      "field_id": "p1_uppercase_023",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "W",
+      "path": "glyphs/uppercase/w/w_001.png",
+      "ink_pixels": 167
+    },
+    {
+      "field_id": "p1_uppercase_024",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "X",
+      "path": "glyphs/uppercase/x/x_001.png",
+      "ink_pixels": 174
+    },
+    {
+      "field_id": "p1_uppercase_025",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Y",
+      "path": "glyphs/uppercase/y/y_001.png",
+      "ink_pixels": 189
+    },
+    {
+      "field_id": "p1_uppercase_026",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Z",
+      "path": "glyphs/uppercase/z/z_001.png",
+      "ink_pixels": 226
+    },
+    {
+      "field_id": "p1_uppercase_027",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "A",
+      "path": "glyphs/uppercase/a/a_002.png",
+      "ink_pixels": 173
+    },
+    {
+      "field_id": "p1_uppercase_028",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "B",
+      "path": "glyphs/uppercase/b/b_002.png",
+      "ink_pixels": 222
+    },
+    {
+      "field_id": "p1_uppercase_029",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "C",
+      "path": "glyphs/uppercase/c/c_002.png",
+      "ink_pixels": 105
+    },
+    {
+      "field_id": "p1_uppercase_030",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "D",
+      "path": "glyphs/uppercase/d/d_002.png",
+      "ink_pixels": 163
+    },
+    {
+      "field_id": "p1_uppercase_031",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "E",
+      "path": "glyphs/uppercase/e/e_002.png",
+      "ink_pixels": 192
+    },
+    {
+      "field_id": "p1_uppercase_032",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "F",
+      "path": "glyphs/uppercase/f/f_002.png",
+      "ink_pixels": 165
+    },
+    {
+      "field_id": "p1_uppercase_033",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "G",
+      "path": "glyphs/uppercase/g/g_002.png",
+      "ink_pixels": 166
+    },
+    {
+      "field_id": "p1_uppercase_034",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "H",
+      "path": "glyphs/uppercase/h/h_002.png",
+      "ink_pixels": 199
+    },
+    {
+      "field_id": "p1_uppercase_035",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "I",
+      "path": "glyphs/uppercase/i/i_002.png",
+      "ink_pixels": 179
+    },
+    {
+      "field_id": "p1_uppercase_036",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "J",
+      "path": "glyphs/uppercase/j/j_002.png",
+      "ink_pixels": 136
+    },
+    {
+      "field_id": "p1_uppercase_037",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "K",
+      "path": "glyphs/uppercase/k/k_002.png",
+      "ink_pixels": 188
+    },
+    {
+      "field_id": "p1_uppercase_038",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "L",
+      "path": "glyphs/uppercase/l/l_002.png",
+      "ink_pixels": 128
+    },
+    {
+      "field_id": "p1_uppercase_039",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "M",
+      "path": "glyphs/uppercase/m/m_002.png",
+      "ink_pixels": 228
+    },
+    {
+      "field_id": "p1_uppercase_040",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "N",
+      "path": "glyphs/uppercase/n/n_002.png",
+      "ink_pixels": 238
+    },
+    {
+      "field_id": "p1_uppercase_041",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "O",
+      "path": "glyphs/uppercase/o/o_002.png",
+      "ink_pixels": 240
+    },
+    {
+      "field_id": "p1_uppercase_042",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "P",
+      "path": "glyphs/uppercase/p/p_002.png",
+      "ink_pixels": 204
+    },
+    {
+      "field_id": "p1_uppercase_043",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Q",
+      "path": "glyphs/uppercase/q/q_002.png",
+      "ink_pixels": 233
+    },
+    {
+      "field_id": "p1_uppercase_044",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "R",
+      "path": "glyphs/uppercase/r/r_002.png",
+      "ink_pixels": 246
+    },
+    {
+      "field_id": "p1_uppercase_045",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "S",
+      "path": "glyphs/uppercase/s/s_002.png",
+      "ink_pixels": 125
+    },
+    {
+      "field_id": "p1_uppercase_046",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "T",
+      "path": "glyphs/uppercase/t/t_002.png",
+      "ink_pixels": 138
+    },
+    {
+      "field_id": "p1_uppercase_047",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "U",
+      "path": "glyphs/uppercase/u/u_002.png",
+      "ink_pixels": 155
+    },
+    {
+      "field_id": "p1_uppercase_048",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "V",
+      "path": "glyphs/uppercase/v/v_002.png",
+      "ink_pixels": 128
+    },
+    {
+      "field_id": "p1_uppercase_049",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "W",
+      "path": "glyphs/uppercase/w/w_002.png",
+      "ink_pixels": 189
+    },
+    {
+      "field_id": "p1_uppercase_050",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "X",
+      "path": "glyphs/uppercase/x/x_002.png",
+      "ink_pixels": 140
+    },
+    {
+      "field_id": "p1_uppercase_051",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Y",
+      "path": "glyphs/uppercase/y/y_002.png",
+      "ink_pixels": 170
+    },
+    {
+      "field_id": "p1_uppercase_052",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Z",
+      "path": "glyphs/uppercase/z/z_002.png",
+      "ink_pixels": 184
+    },
+    {
+      "field_id": "p1_uppercase_053",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "A",
+      "path": "glyphs/uppercase/a/a_003.png",
+      "ink_pixels": 182
+    },
+    {
+      "field_id": "p1_uppercase_054",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "B",
+      "path": "glyphs/uppercase/b/b_003.png",
+      "ink_pixels": 233
+    },
+    {
+      "field_id": "p1_uppercase_055",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "C",
+      "path": "glyphs/uppercase/c/c_003.png",
+      "ink_pixels": 112
+    },
+    {
+      "field_id": "p1_uppercase_056",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "D",
+      "path": "glyphs/uppercase/d/d_003.png",
+      "ink_pixels": 211
+    },
+    {
+      "field_id": "p1_uppercase_057",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "E",
+      "path": "glyphs/uppercase/e/e_003.png",
+      "ink_pixels": 259
+    },
+    {
+      "field_id": "p1_uppercase_058",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "F",
+      "path": "glyphs/uppercase/f/f_003.png",
+      "ink_pixels": 231
+    },
+    {
+      "field_id": "p1_uppercase_059",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "G",
+      "path": "glyphs/uppercase/g/g_003.png",
+      "ink_pixels": 181
+    },
+    {
+      "field_id": "p1_uppercase_060",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "H",
+      "path": "glyphs/uppercase/h/h_003.png",
+      "ink_pixels": 185
+    },
+    {
+      "field_id": "p1_uppercase_061",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "I",
+      "path": "glyphs/uppercase/i/i_003.png",
+      "ink_pixels": 79
+    },
+    {
+      "field_id": "p1_uppercase_062",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "J",
+      "path": "glyphs/uppercase/j/j_003.png",
+      "ink_pixels": 136
+    },
+    {
+      "field_id": "p1_uppercase_063",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "K",
+      "path": "glyphs/uppercase/k/k_003.png",
+      "ink_pixels": 219
+    },
+    {
+      "field_id": "p1_uppercase_064",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "L",
+      "path": "glyphs/uppercase/l/l_003.png",
+      "ink_pixels": 155
+    },
+    {
+      "field_id": "p1_uppercase_065",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "M",
+      "path": "glyphs/uppercase/m/m_003.png",
+      "ink_pixels": 209
+    },
+    {
+      "field_id": "p1_uppercase_066",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "N",
+      "path": "glyphs/uppercase/n/n_003.png",
+      "ink_pixels": 219
+    },
+    {
+      "field_id": "p1_uppercase_067",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "O",
+      "path": "glyphs/uppercase/o/o_003.png",
+      "ink_pixels": 182
+    },
+    {
+      "field_id": "p1_uppercase_068",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "P",
+      "path": "glyphs/uppercase/p/p_003.png",
+      "ink_pixels": 180
+    },
+    {
+      "field_id": "p1_uppercase_069",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Q",
+      "path": "glyphs/uppercase/q/q_003.png",
+      "ink_pixels": 249
+    },
+    {
+      "field_id": "p1_uppercase_070",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "R",
+      "path": "glyphs/uppercase/r/r_003.png",
+      "ink_pixels": 282
+    },
+    {
+      "field_id": "p1_uppercase_071",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "S",
+      "path": "glyphs/uppercase/s/s_003.png",
+      "ink_pixels": 132
+    },
+    {
+      "field_id": "p1_uppercase_072",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "T",
+      "path": "glyphs/uppercase/t/t_003.png",
+      "ink_pixels": 173
+    },
+    {
+      "field_id": "p1_uppercase_073",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "U",
+      "path": "glyphs/uppercase/u/u_003.png",
+      "ink_pixels": 174
+    },
+    {
+      "field_id": "p1_uppercase_074",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "V",
+      "path": "glyphs/uppercase/v/v_003.png",
+      "ink_pixels": 153
+    },
+    {
+      "field_id": "p1_uppercase_075",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "W",
+      "path": "glyphs/uppercase/w/w_003.png",
+      "ink_pixels": 177
+    },
+    {
+      "field_id": "p1_uppercase_076",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "X",
+      "path": "glyphs/uppercase/x/x_003.png",
+      "ink_pixels": 150
+    },
+    {
+      "field_id": "p1_uppercase_077",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Y",
+      "path": "glyphs/uppercase/y/y_003.png",
+      "ink_pixels": 159
+    },
+    {
+      "field_id": "p1_uppercase_078",
+      "page": 1,
+      "kind": "uppercase",
+      "label": "Z",
+      "path": "glyphs/uppercase/z/z_003.png",
+      "ink_pixels": 219
+    },
+    {
+      "field_id": "p1_lowercase_001",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "a",
+      "path": "glyphs/lowercase/a/a_001.png",
+      "ink_pixels": 143
+    },
+    {
+      "field_id": "p1_lowercase_002",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "b",
+      "path": "glyphs/lowercase/b/b_001.png",
+      "ink_pixels": 153
+    },
+    {
+      "field_id": "p1_lowercase_003",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "c",
+      "path": "glyphs/lowercase/c/c_001.png",
+      "ink_pixels": 75
+    },
+    {
+      "field_id": "p1_lowercase_004",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "d",
+      "path": "glyphs/lowercase/d/d_001.png",
+      "ink_pixels": 144
+    },
+    {
+      "field_id": "p1_lowercase_005",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "e",
+      "path": "glyphs/lowercase/e/e_001.png",
+      "ink_pixels": 141
+    },
+    {
+      "field_id": "p1_lowercase_006",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "f",
+      "path": "glyphs/lowercase/f/f_001.png",
+      "ink_pixels": 161
+    },
+    {
+      "field_id": "p1_lowercase_007",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "g",
+      "path": "glyphs/lowercase/g/g_001.png",
+      "ink_pixels": 135
+    },
+    {
+      "field_id": "p1_lowercase_008",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "h",
+      "path": "glyphs/lowercase/h/h_001.png",
+      "ink_pixels": 143
+    },
+    {
+      "field_id": "p1_lowercase_009",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "i",
+      "path": "glyphs/lowercase/i/i_001.png",
+      "ink_pixels": 72
+    },
+    {
+      "field_id": "p1_lowercase_010",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "j",
+      "path": "glyphs/lowercase/j/j_001.png",
+      "ink_pixels": 99
+    },
+    {
+      "field_id": "p1_lowercase_011",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "k",
+      "path": "glyphs/lowercase/k/k_001.png",
+      "ink_pixels": 173
+    },
+    {
+      "field_id": "p1_lowercase_012",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "l",
+      "path": "glyphs/lowercase/l/l_001.png",
+      "ink_pixels": 110
+    },
+    {
+      "field_id": "p1_lowercase_013",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "m",
+      "path": "glyphs/lowercase/m/m_001.png",
+      "ink_pixels": 168
+    },
+    {
+      "field_id": "p1_lowercase_014",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "n",
+      "path": "glyphs/lowercase/n/n_001.png",
+      "ink_pixels": 138
+    },
+    {
+      "field_id": "p1_lowercase_015",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "o",
+      "path": "glyphs/lowercase/o/o_001.png",
+      "ink_pixels": 129
+    },
+    {
+      "field_id": "p1_lowercase_016",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "p",
+      "path": "glyphs/lowercase/p/p_001.png",
+      "ink_pixels": 193
+    },
+    {
+      "field_id": "p1_lowercase_017",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "q",
+      "path": "glyphs/lowercase/q/q_001.png",
+      "ink_pixels": 233
+    },
+    {
+      "field_id": "p1_lowercase_018",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "r",
+      "path": "glyphs/lowercase/r/r_001.png",
+      "ink_pixels": 111
+    },
+    {
+      "field_id": "p1_lowercase_019",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "s",
+      "path": "glyphs/lowercase/s/s_001.png",
+      "ink_pixels": 114
+    },
+    {
+      "field_id": "p1_lowercase_020",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "t",
+      "path": "glyphs/lowercase/t/t_001.png",
+      "ink_pixels": 122
+    },
+    {
+      "field_id": "p1_lowercase_021",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "u",
+      "path": "glyphs/lowercase/u/u_001.png",
+      "ink_pixels": 127
+    },
+    {
+      "field_id": "p1_lowercase_022",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "v",
+      "path": "glyphs/lowercase/v/v_001.png",
+      "ink_pixels": 144
+    },
+    {
+      "field_id": "p1_lowercase_023",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "w",
+      "path": "glyphs/lowercase/w/w_001.png",
+      "ink_pixels": 161
+    },
+    {
+      "field_id": "p1_lowercase_024",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "x",
+      "path": "glyphs/lowercase/x/x_001.png",
+      "ink_pixels": 147
+    },
+    {
+      "field_id": "p1_lowercase_025",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "y",
+      "path": "glyphs/lowercase/y/y_001.png",
+      "ink_pixels": 182
+    },
+    {
+      "field_id": "p1_lowercase_026",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "z",
+      "path": "glyphs/lowercase/z/z_001.png",
+      "ink_pixels": 194
+    },
+    {
+      "field_id": "p1_lowercase_027",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "a",
+      "path": "glyphs/lowercase/a/a_002.png",
+      "ink_pixels": 134
+    },
+    {
+      "field_id": "p1_lowercase_028",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "b",
+      "path": "glyphs/lowercase/b/b_002.png",
+      "ink_pixels": 167
+    },
+    {
+      "field_id": "p1_lowercase_029",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "c",
+      "path": "glyphs/lowercase/c/c_002.png",
+      "ink_pixels": 98
+    },
+    {
+      "field_id": "p1_lowercase_030",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "d",
+      "path": "glyphs/lowercase/d/d_002.png",
+      "ink_pixels": 194
+    },
+    {
+      "field_id": "p1_lowercase_031",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "e",
+      "path": "glyphs/lowercase/e/e_002.png",
+      "ink_pixels": 137
+    },
+    {
+      "field_id": "p1_lowercase_032",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "f",
+      "path": "glyphs/lowercase/f/f_002.png",
+      "ink_pixels": 142
+    },
+    {
+      "field_id": "p1_lowercase_033",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "g",
+      "path": "glyphs/lowercase/g/g_002.png",
+      "ink_pixels": 181
+    },
+    {
+      "field_id": "p1_lowercase_034",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "h",
+      "path": "glyphs/lowercase/h/h_002.png",
+      "ink_pixels": 119
+    },
+    {
+      "field_id": "p1_lowercase_035",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "i",
+      "path": "glyphs/lowercase/i/i_002.png",
+      "ink_pixels": 69
+    },
+    {
+      "field_id": "p1_lowercase_036",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "j",
+      "path": "glyphs/lowercase/j/j_002.png",
+      "ink_pixels": 81
+    },
+    {
+      "field_id": "p1_lowercase_037",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "k",
+      "path": "glyphs/lowercase/k/k_002.png",
+      "ink_pixels": 185
+    },
+    {
+      "field_id": "p1_lowercase_038",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "l",
+      "path": "glyphs/lowercase/l/l_002.png",
+      "ink_pixels": 97
+    },
+    {
+      "field_id": "p1_lowercase_039",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "m",
+      "path": "glyphs/lowercase/m/m_002.png",
+      "ink_pixels": 149
+    },
+    {
+      "field_id": "p1_lowercase_040",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "n",
+      "path": "glyphs/lowercase/n/n_002.png",
+      "ink_pixels": 142
+    },
+    {
+      "field_id": "p1_lowercase_041",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "o",
+      "path": "glyphs/lowercase/o/o_002.png",
+      "ink_pixels": 152
+    },
+    {
+      "field_id": "p1_lowercase_042",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "p",
+      "path": "glyphs/lowercase/p/p_002.png",
+      "ink_pixels": 165
+    },
+    {
+      "field_id": "p1_lowercase_043",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "q",
+      "path": "glyphs/lowercase/q/q_002.png",
+      "ink_pixels": 234
+    },
+    {
+      "field_id": "p1_lowercase_044",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "r",
+      "path": "glyphs/lowercase/r/r_002.png",
+      "ink_pixels": 97
+    },
+    {
+      "field_id": "p1_lowercase_045",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "s",
+      "path": "glyphs/lowercase/s/s_002.png",
+      "ink_pixels": 99
+    },
+    {
+      "field_id": "p1_lowercase_046",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "t",
+      "path": "glyphs/lowercase/t/t_002.png",
+      "ink_pixels": 100
+    },
+    {
+      "field_id": "p1_lowercase_047",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "u",
+      "path": "glyphs/lowercase/u/u_002.png",
+      "ink_pixels": 108
+    },
+    {
+      "field_id": "p1_lowercase_048",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "v",
+      "path": "glyphs/lowercase/v/v_002.png",
+      "ink_pixels": 125
+    },
+    {
+      "field_id": "p1_lowercase_049",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "w",
+      "path": "glyphs/lowercase/w/w_002.png",
+      "ink_pixels": 166
+    },
+    {
+      "field_id": "p1_lowercase_050",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "x",
+      "path": "glyphs/lowercase/x/x_002.png",
+      "ink_pixels": 105
+    },
+    {
+      "field_id": "p1_lowercase_051",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "y",
+      "path": "glyphs/lowercase/y/y_002.png",
+      "ink_pixels": 117
+    },
+    {
+      "field_id": "p1_lowercase_052",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "z",
+      "path": "glyphs/lowercase/z/z_002.png",
+      "ink_pixels": 189
+    },
+    {
+      "field_id": "p1_lowercase_053",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "a",
+      "path": "glyphs/lowercase/a/a_003.png",
+      "ink_pixels": 172
+    },
+    {
+      "field_id": "p1_lowercase_054",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "b",
+      "path": "glyphs/lowercase/b/b_003.png",
+      "ink_pixels": 137
+    },
+    {
+      "field_id": "p1_lowercase_055",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "c",
+      "path": "glyphs/lowercase/c/c_003.png",
+      "ink_pixels": 77
+    },
+    {
+      "field_id": "p1_lowercase_056",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "d",
+      "path": "glyphs/lowercase/d/d_003.png",
+      "ink_pixels": 195
+    },
+    {
+      "field_id": "p1_lowercase_057",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "e",
+      "path": "glyphs/lowercase/e/e_003.png",
+      "ink_pixels": 139
+    },
+    {
+      "field_id": "p1_lowercase_058",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "f",
+      "path": "glyphs/lowercase/f/f_003.png",
+      "ink_pixels": 135
+    },
+    {
+      "field_id": "p1_lowercase_059",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "g",
+      "path": "glyphs/lowercase/g/g_003.png",
+      "ink_pixels": 156
+    },
+    {
+      "field_id": "p1_lowercase_060",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "h",
+      "path": "glyphs/lowercase/h/h_003.png",
+      "ink_pixels": 135
+    },
+    {
+      "field_id": "p1_lowercase_061",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "i",
+      "path": "glyphs/lowercase/i/i_003.png",
+      "ink_pixels": 88
+    },
+    {
+      "field_id": "p1_lowercase_062",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "j",
+      "path": "glyphs/lowercase/j/j_003.png",
+      "ink_pixels": 129
+    },
+    {
+      "field_id": "p1_lowercase_063",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "k",
+      "path": "glyphs/lowercase/k/k_003.png",
+      "ink_pixels": 179
+    },
+    {
+      "field_id": "p1_lowercase_064",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "l",
+      "path": "glyphs/lowercase/l/l_003.png",
+      "ink_pixels": 96
+    },
+    {
+      "field_id": "p1_lowercase_065",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "m",
+      "path": "glyphs/lowercase/m/m_003.png",
+      "ink_pixels": 160
+    },
+    {
+      "field_id": "p1_lowercase_066",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "n",
+      "path": "glyphs/lowercase/n/n_003.png",
+      "ink_pixels": 130
+    },
+    {
+      "field_id": "p1_lowercase_067",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "o",
+      "path": "glyphs/lowercase/o/o_003.png",
+      "ink_pixels": 138
+    },
+    {
+      "field_id": "p1_lowercase_068",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "p",
+      "path": "glyphs/lowercase/p/p_003.png",
+      "ink_pixels": 130
+    },
+    {
+      "field_id": "p1_lowercase_069",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "q",
+      "path": "glyphs/lowercase/q/q_003.png",
+      "ink_pixels": 250
+    },
+    {
+      "field_id": "p1_lowercase_070",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "r",
+      "path": "glyphs/lowercase/r/r_003.png",
+      "ink_pixels": 111
+    },
+    {
+      "field_id": "p1_lowercase_071",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "s",
+      "path": "glyphs/lowercase/s/s_003.png",
+      "ink_pixels": 110
+    },
+    {
+      "field_id": "p1_lowercase_072",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "t",
+      "path": "glyphs/lowercase/t/t_003.png",
+      "ink_pixels": 154
+    },
+    {
+      "field_id": "p1_lowercase_073",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "u",
+      "path": "glyphs/lowercase/u/u_003.png",
+      "ink_pixels": 135
+    },
+    {
+      "field_id": "p1_lowercase_074",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "v",
+      "path": "glyphs/lowercase/v/v_003.png",
+      "ink_pixels": 123
+    },
+    {
+      "field_id": "p1_lowercase_075",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "w",
+      "path": "glyphs/lowercase/w/w_003.png",
+      "ink_pixels": 127
+    },
+    {
+      "field_id": "p1_lowercase_076",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "x",
+      "path": "glyphs/lowercase/x/x_003.png",
+      "ink_pixels": 112
+    },
+    {
+      "field_id": "p1_lowercase_077",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "y",
+      "path": "glyphs/lowercase/y/y_003.png",
+      "ink_pixels": 169
+    },
+    {
+      "field_id": "p1_lowercase_078",
+      "page": 1,
+      "kind": "lowercase",
+      "label": "z",
+      "path": "glyphs/lowercase/z/z_003.png",
+      "ink_pixels": 156
+    },
+    {
+      "field_id": "p1_digit_001",
+      "page": 1,
+      "kind": "digit",
+      "label": "0",
+      "path": "glyphs/digit/0/0_001.png",
+      "ink_pixels": 156
+    },
+    {
+      "field_id": "p1_digit_002",
+      "page": 1,
+      "kind": "digit",
+      "label": "1",
+      "path": "glyphs/digit/1/1_001.png",
+      "ink_pixels": 69
+    },
+    {
+      "field_id": "p1_digit_003",
+      "page": 1,
+      "kind": "digit",
+      "label": "2",
+      "path": "glyphs/digit/2/2_001.png",
+      "ink_pixels": 130
+    },
+    {
+      "field_id": "p1_digit_004",
+      "page": 1,
+      "kind": "digit",
+      "label": "3",
+      "path": "glyphs/digit/3/3_001.png",
+      "ink_pixels": 141
+    },
+    {
+      "field_id": "p1_digit_005",
+      "page": 1,
+      "kind": "digit",
+      "label": "4",
+      "path": "glyphs/digit/4/4_001.png",
+      "ink_pixels": 153
+    },
+    {
+      "field_id": "p1_digit_006",
+      "page": 1,
+      "kind": "digit",
+      "label": "5",
+      "path": "glyphs/digit/5/5_001.png",
+      "ink_pixels": 172
+    },
+    {
+      "field_id": "p1_digit_007",
+      "page": 1,
+      "kind": "digit",
+      "label": "6",
+      "path": "glyphs/digit/6/6_001.png",
+      "ink_pixels": 154
+    },
+    {
+      "field_id": "p1_digit_008",
+      "page": 1,
+      "kind": "digit",
+      "label": "7",
+      "path": "glyphs/digit/7/7_001.png",
+      "ink_pixels": 103
+    },
+    {
+      "field_id": "p1_digit_009",
+      "page": 1,
+      "kind": "digit",
+      "label": "8",
+      "path": "glyphs/digit/8/8_001.png",
+      "ink_pixels": 220
+    },
+    {
+      "field_id": "p1_digit_010",
+      "page": 1,
+      "kind": "digit",
+      "label": "9",
+      "path": "glyphs/digit/9/9_001.png",
+      "ink_pixels": 192
+    },
+    {
+      "field_id": "p1_digit_011",
+      "page": 1,
+      "kind": "digit",
+      "label": "0",
+      "path": "glyphs/digit/0/0_002.png",
+      "ink_pixels": 217
+    },
+    {
+      "field_id": "p1_digit_012",
+      "page": 1,
+      "kind": "digit",
+      "label": "1",
+      "path": "glyphs/digit/1/1_002.png",
+      "ink_pixels": 69
+    },
+    {
+      "field_id": "p1_digit_013",
+      "page": 1,
+      "kind": "digit",
+      "label": "2",
+      "path": "glyphs/digit/2/2_002.png",
+      "ink_pixels": 142
+    },
+    {
+      "field_id": "p1_digit_014",
+      "page": 1,
+      "kind": "digit",
+      "label": "3",
+      "path": "glyphs/digit/3/3_002.png",
+      "ink_pixels": 127
+    },
+    {
+      "field_id": "p1_digit_015",
+      "page": 1,
+      "kind": "digit",
+      "label": "4",
+      "path": "glyphs/digit/4/4_002.png",
+      "ink_pixels": 136
+    },
+    {
+      "field_id": "p1_digit_016",
+      "page": 1,
+      "kind": "digit",
+      "label": "5",
+      "path": "glyphs/digit/5/5_002.png",
+      "ink_pixels": 177
+    },
+    {
+      "field_id": "p1_digit_017",
+      "page": 1,
+      "kind": "digit",
+      "label": "6",
+      "path": "glyphs/digit/6/6_002.png",
+      "ink_pixels": 111
+    },
+    {
+      "field_id": "p1_digit_018",
+      "page": 1,
+      "kind": "digit",
+      "label": "7",
+      "path": "glyphs/digit/7/7_002.png",
+      "ink_pixels": 153
+    },
+    {
+      "field_id": "p1_digit_019",
+      "page": 1,
+      "kind": "digit",
+      "label": "8",
+      "path": "glyphs/digit/8/8_002.png",
+      "ink_pixels": 234
+    },
+    {
+      "field_id": "p1_digit_020",
+      "page": 1,
+      "kind": "digit",
+      "label": "9",
+      "path": "glyphs/digit/9/9_002.png",
+      "ink_pixels": 162
+    },
+    {
+      "field_id": "p1_digit_021",
+      "page": 1,
+      "kind": "digit",
+      "label": "0",
+      "path": "glyphs/digit/0/0_003.png",
+      "ink_pixels": 153
+    },
+    {
+      "field_id": "p1_digit_022",
+      "page": 1,
+      "kind": "digit",
+      "label": "1",
+      "path": "glyphs/digit/1/1_003.png",
+      "ink_pixels": 95
+    },
+    {
+      "field_id": "p1_digit_023",
+      "page": 1,
+      "kind": "digit",
+      "label": "2",
+      "path": "glyphs/digit/2/2_003.png",
+      "ink_pixels": 142
+    },
+    {
+      "field_id": "p1_digit_024",
+      "page": 1,
+      "kind": "digit",
+      "label": "3",
+      "path": "glyphs/digit/3/3_003.png",
+      "ink_pixels": 155
+    },
+    {
+      "field_id": "p1_digit_025",
+      "page": 1,
+      "kind": "digit",
+      "label": "4",
+      "path": "glyphs/digit/4/4_003.png",
+      "ink_pixels": 164
+    },
+    {
+      "field_id": "p1_digit_026",
+      "page": 1,
+      "kind": "digit",
+      "label": "5",
+      "path": "glyphs/digit/5/5_003.png",
+      "ink_pixels": 159
+    },
+    {
+      "field_id": "p1_digit_027",
+      "page": 1,
+      "kind": "digit",
+      "label": "6",
+      "path": "glyphs/digit/6/6_003.png",
+      "ink_pixels": 132
+    },
+    {
+      "field_id": "p1_digit_028",
+      "page": 1,
+      "kind": "digit",
+      "label": "7",
+      "path": "glyphs/digit/7/7_003.png",
+      "ink_pixels": 146
+    },
+    {
+      "field_id": "p1_digit_029",
+      "page": 1,
+      "kind": "digit",
+      "label": "8",
+      "path": "glyphs/digit/8/8_003.png",
+      "ink_pixels": 272
+    },
+    {
+      "field_id": "p1_digit_030",
+      "page": 1,
+      "kind": "digit",
+      "label": "9",
+      "path": "glyphs/digit/9/9_003.png",
+      "ink_pixels": 160
+    },
+    {
+      "field_id": "p1_punctuation_001",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ".",
+      "path": "glyphs/punctuation/period/period_001.png",
+      "ink_pixels": 12
+    },
+    {
+      "field_id": "p1_punctuation_002",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ",",
+      "path": "glyphs/punctuation/comma/comma_001.png",
+      "ink_pixels": 56
+    },
+    {
+      "field_id": "p1_punctuation_003",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "!",
+      "path": "glyphs/punctuation/exclamation/exclamation_001.png",
+      "ink_pixels": 71
+    },
+    {
+      "field_id": "p1_punctuation_004",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "?",
+      "path": "glyphs/punctuation/question/question_001.png",
+      "ink_pixels": 137
+    },
+    {
+      "field_id": "p1_punctuation_005",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ";",
+      "path": "glyphs/punctuation/semicolon/semicolon_001.png",
+      "ink_pixels": 70
+    },
+    {
+      "field_id": "p1_punctuation_006",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ":",
+      "path": "glyphs/punctuation/colon/colon_001.png",
+      "ink_pixels": 31
+    },
+    {
+      "field_id": "p1_punctuation_007",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "'",
+      "path": "glyphs/punctuation/apostrophe/apostrophe_001.png",
+      "ink_pixels": 63
+    },
+    {
+      "field_id": "p1_punctuation_008",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "\"",
+      "path": "glyphs/punctuation/quote/quote_001.png",
+      "ink_pixels": 79
+    },
+    {
+      "field_id": "p1_punctuation_009",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "(",
+      "path": "glyphs/punctuation/left_paren/left_paren_001.png",
+      "ink_pixels": 120
+    },
+    {
+      "field_id": "p1_punctuation_010",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ")",
+      "path": "glyphs/punctuation/right_paren/right_paren_001.png",
+      "ink_pixels": 130
+    },
+    {
+      "field_id": "p1_punctuation_011",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "-",
+      "path": "glyphs/punctuation/hyphen/hyphen_001.png",
+      "ink_pixels": 37
+    },
+    {
+      "field_id": "p1_punctuation_012",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "/",
+      "path": "glyphs/punctuation/slash/slash_001.png",
+      "ink_pixels": 87
+    },
+    {
+      "field_id": "p1_punctuation_013",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "&",
+      "path": "glyphs/punctuation/ampersand/ampersand_001.png",
+      "ink_pixels": 266
+    },
+    {
+      "field_id": "p1_punctuation_014",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "+",
+      "path": "glyphs/punctuation/plus/plus_001.png",
+      "ink_pixels": 98
+    },
+    {
+      "field_id": "p1_punctuation_015",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "=",
+      "path": "glyphs/punctuation/equals/equals_001.png",
+      "ink_pixels": 71
+    },
+    {
+      "field_id": "p1_punctuation_016",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "#",
+      "path": "glyphs/punctuation/hash/hash_001.png",
+      "ink_pixels": 297
+    },
+    {
+      "field_id": "p1_punctuation_017",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ".",
+      "path": "glyphs/punctuation/period/period_002.png",
+      "ink_pixels": 14
+    },
+    {
+      "field_id": "p1_punctuation_018",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ",",
+      "path": "glyphs/punctuation/comma/comma_002.png",
+      "ink_pixels": 61
+    },
+    {
+      "field_id": "p1_punctuation_019",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "!",
+      "path": "glyphs/punctuation/exclamation/exclamation_002.png",
+      "ink_pixels": 91
+    },
+    {
+      "field_id": "p1_punctuation_020",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "?",
+      "path": "glyphs/punctuation/question/question_002.png",
+      "ink_pixels": 120
+    },
+    {
+      "field_id": "p1_punctuation_021",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ";",
+      "path": "glyphs/punctuation/semicolon/semicolon_002.png",
+      "ink_pixels": 74
+    },
+    {
+      "field_id": "p1_punctuation_022",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ":",
+      "path": "glyphs/punctuation/colon/colon_002.png",
+      "ink_pixels": 42
+    },
+    {
+      "field_id": "p1_punctuation_023",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "'",
+      "path": "glyphs/punctuation/apostrophe/apostrophe_002.png",
+      "ink_pixels": 82
+    },
+    {
+      "field_id": "p1_punctuation_024",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "\"",
+      "path": "glyphs/punctuation/quote/quote_002.png",
+      "ink_pixels": 90
+    },
+    {
+      "field_id": "p1_punctuation_025",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "(",
+      "path": "glyphs/punctuation/left_paren/left_paren_002.png",
+      "ink_pixels": 102
+    },
+    {
+      "field_id": "p1_punctuation_026",
+      "page": 1,
+      "kind": "punctuation",
+      "label": ")",
+      "path": "glyphs/punctuation/right_paren/right_paren_002.png",
+      "ink_pixels": 80
+    },
+    {
+      "field_id": "p1_punctuation_027",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "-",
+      "path": "glyphs/punctuation/hyphen/hyphen_002.png",
+      "ink_pixels": 72
+    },
+    {
+      "field_id": "p1_punctuation_028",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "/",
+      "path": "glyphs/punctuation/slash/slash_002.png",
+      "ink_pixels": 95
+    },
+    {
+      "field_id": "p1_punctuation_029",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "&",
+      "path": "glyphs/punctuation/ampersand/ampersand_002.png",
+      "ink_pixels": 288
+    },
+    {
+      "field_id": "p1_punctuation_030",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "+",
+      "path": "glyphs/punctuation/plus/plus_002.png",
+      "ink_pixels": 97
+    },
+    {
+      "field_id": "p1_punctuation_031",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "=",
+      "path": "glyphs/punctuation/equals/equals_002.png",
+      "ink_pixels": 64
+    },
+    {
+      "field_id": "p1_punctuation_032",
+      "page": 1,
+      "kind": "punctuation",
+      "label": "#",
+      "path": "glyphs/punctuation/hash/hash_002.png",
+      "ink_pixels": 250
+    },
+    {
+      "field_id": "p2_ligature_001",
+      "page": 2,
+      "kind": "ligature",
+      "label": "th",
+      "path": "glyphs/ligature/th/th_001.png",
+      "ink_pixels": 266
+    },
+    {
+      "field_id": "p2_ligature_002",
+      "page": 2,
+      "kind": "ligature",
+      "label": "he",
+      "path": "glyphs/ligature/he/he_001.png",
+      "ink_pixels": 327
+    },
+    {
+      "field_id": "p2_ligature_003",
+      "page": 2,
+      "kind": "ligature",
+      "label": "in",
+      "path": "glyphs/ligature/in/in_001.png",
+      "ink_pixels": 158
+    },
+    {
+      "field_id": "p2_ligature_004",
+      "page": 2,
+      "kind": "ligature",
+      "label": "er",
+      "path": "glyphs/ligature/er/er_001.png",
+      "ink_pixels": 193
+    },
+    {
+      "field_id": "p2_ligature_005",
+      "page": 2,
+      "kind": "ligature",
+      "label": "an",
+      "path": "glyphs/ligature/an/an_001.png",
+      "ink_pixels": 222
+    },
+    {
+      "field_id": "p2_ligature_006",
+      "page": 2,
+      "kind": "ligature",
+      "label": "re",
+      "path": "glyphs/ligature/re/re_001.png",
+      "ink_pixels": 212
+    },
+    {
+      "field_id": "p2_ligature_007",
+      "page": 2,
+      "kind": "ligature",
+      "label": "on",
+      "path": "glyphs/ligature/on/on_001.png",
+      "ink_pixels": 264
+    },
+    {
+      "field_id": "p2_ligature_008",
+      "page": 2,
+      "kind": "ligature",
+      "label": "at",
+      "path": "glyphs/ligature/at/at_001.png",
+      "ink_pixels": 277
+    },
+    {
+      "field_id": "p2_ligature_009",
+      "page": 2,
+      "kind": "ligature",
+      "label": "en",
+      "path": "glyphs/ligature/en/en_001.png",
+      "ink_pixels": 291
+    },
+    {
+      "field_id": "p2_ligature_010",
+      "page": 2,
+      "kind": "ligature",
+      "label": "nd",
+      "path": "glyphs/ligature/nd/nd_001.png",
+      "ink_pixels": 264
+    },
+    {
+      "field_id": "p2_ligature_011",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ou",
+      "path": "glyphs/ligature/ou/ou_001.png",
+      "ink_pixels": 221
+    },
+    {
+      "field_id": "p2_ligature_012",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ea",
+      "path": "glyphs/ligature/ea/ea_001.png",
+      "ink_pixels": 248
+    },
+    {
+      "field_id": "p2_ligature_013",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ng",
+      "path": "glyphs/ligature/ng/ng_001.png",
+      "ink_pixels": 280
+    },
+    {
+      "field_id": "p2_ligature_014",
+      "page": 2,
+      "kind": "ligature",
+      "label": "as",
+      "path": "glyphs/ligature/as/as_001.png",
+      "ink_pixels": 232
+    },
+    {
+      "field_id": "p2_ligature_015",
+      "page": 2,
+      "kind": "ligature",
+      "label": "or",
+      "path": "glyphs/ligature/or/or_001.png",
+      "ink_pixels": 264
+    },
+    {
+      "field_id": "p2_ligature_016",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ti",
+      "path": "glyphs/ligature/ti/ti_001.png",
+      "ink_pixels": 178
+    },
+    {
+      "field_id": "p2_ligature_017",
+      "page": 2,
+      "kind": "ligature",
+      "label": "is",
+      "path": "glyphs/ligature/is/is_001.png",
+      "ink_pixels": 201
+    },
+    {
+      "field_id": "p2_ligature_018",
+      "page": 2,
+      "kind": "ligature",
+      "label": "et",
+      "path": "glyphs/ligature/et/et_001.png",
+      "ink_pixels": 254
+    },
+    {
+      "field_id": "p2_ligature_019",
+      "page": 2,
+      "kind": "ligature",
+      "label": "it",
+      "path": "glyphs/ligature/it/it_001.png",
+      "ink_pixels": 205
+    },
+    {
+      "field_id": "p2_ligature_020",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ar",
+      "path": "glyphs/ligature/ar/ar_001.png",
+      "ink_pixels": 224
+    },
+    {
+      "field_id": "p2_ligature_021",
+      "page": 2,
+      "kind": "ligature",
+      "label": "te",
+      "path": "glyphs/ligature/te/te_001.png",
+      "ink_pixels": 217
+    },
+    {
+      "field_id": "p2_ligature_022",
+      "page": 2,
+      "kind": "ligature",
+      "label": "se",
+      "path": "glyphs/ligature/se/se_001.png",
+      "ink_pixels": 208
+    },
+    {
+      "field_id": "p2_ligature_023",
+      "page": 2,
+      "kind": "ligature",
+      "label": "hi",
+      "path": "glyphs/ligature/hi/hi_001.png",
+      "ink_pixels": 217
+    },
+    {
+      "field_id": "p2_ligature_024",
+      "page": 2,
+      "kind": "ligature",
+      "label": "of",
+      "path": "glyphs/ligature/of/of_001.png",
+      "ink_pixels": 291
+    },
+    {
+      "field_id": "p2_ligature_025",
+      "page": 2,
+      "kind": "ligature",
+      "label": "to",
+      "path": "glyphs/ligature/to/to_001.png",
+      "ink_pixels": 194
+    },
+    {
+      "field_id": "p2_ligature_026",
+      "page": 2,
+      "kind": "ligature",
+      "label": "st",
+      "path": "glyphs/ligature/st/st_001.png",
+      "ink_pixels": 240
+    },
+    {
+      "field_id": "p2_ligature_027",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ch",
+      "path": "glyphs/ligature/ch/ch_001.png",
+      "ink_pixels": 197
+    },
+    {
+      "field_id": "p2_ligature_028",
+      "page": 2,
+      "kind": "ligature",
+      "label": "sh",
+      "path": "glyphs/ligature/sh/sh_001.png",
+      "ink_pixels": 275
+    },
+    {
+      "field_id": "p2_ligature_029",
+      "page": 2,
+      "kind": "ligature",
+      "label": "wh",
+      "path": "glyphs/ligature/wh/wh_001.png",
+      "ink_pixels": 232
+    },
+    {
+      "field_id": "p2_ligature_030",
+      "page": 2,
+      "kind": "ligature",
+      "label": "qu",
+      "path": "glyphs/ligature/qu/qu_001.png",
+      "ink_pixels": 251
+    },
+    {
+      "field_id": "p2_ligature_031",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ll",
+      "path": "glyphs/ligature/ll/ll_001.png",
+      "ink_pixels": 158
+    },
+    {
+      "field_id": "p2_ligature_032",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ss",
+      "path": "glyphs/ligature/ss/ss_001.png",
+      "ink_pixels": 204
+    },
+    {
+      "field_id": "p2_ligature_033",
+      "page": 2,
+      "kind": "ligature",
+      "label": "oo",
+      "path": "glyphs/ligature/oo/oo_001.png",
+      "ink_pixels": 229
+    },
+    {
+      "field_id": "p2_ligature_034",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ee",
+      "path": "glyphs/ligature/ee/ee_001.png",
+      "ink_pixels": 243
+    },
+    {
+      "field_id": "p2_ligature_035",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ai",
+      "path": "glyphs/ligature/ai/ai_001.png",
+      "ink_pixels": 195
+    },
+    {
+      "field_id": "p2_ligature_036",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ay",
+      "path": "glyphs/ligature/ay/ay_001.png",
+      "ink_pixels": 317
+    },
+    {
+      "field_id": "p2_ligature_037",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ed",
+      "path": "glyphs/ligature/ed/ed_001.png",
+      "ink_pixels": 279
+    },
+    {
+      "field_id": "p2_ligature_038",
+      "page": 2,
+      "kind": "ligature",
+      "label": "le",
+      "path": "glyphs/ligature/le/le_001.png",
+      "ink_pixels": 203
+    },
+    {
+      "field_id": "p2_ligature_039",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ve",
+      "path": "glyphs/ligature/ve/ve_001.png",
+      "ink_pixels": 235
+    },
+    {
+      "field_id": "p2_ligature_040",
+      "page": 2,
+      "kind": "ligature",
+      "label": "al",
+      "path": "glyphs/ligature/al/al_001.png",
+      "ink_pixels": 253
+    },
+    {
+      "field_id": "p2_ligature_041",
+      "page": 2,
+      "kind": "ligature",
+      "label": "li",
+      "path": "glyphs/ligature/li/li_001.png",
+      "ink_pixels": 138
+    },
+    {
+      "field_id": "p2_ligature_042",
+      "page": 2,
+      "kind": "ligature",
+      "label": "lo",
+      "path": "glyphs/ligature/lo/lo_001.png",
+      "ink_pixels": 194
+    },
+    {
+      "field_id": "p2_ligature_043",
+      "page": 2,
+      "kind": "ligature",
+      "label": "el",
+      "path": "glyphs/ligature/el/el_001.png",
+      "ink_pixels": 206
+    },
+    {
+      "field_id": "p2_ligature_044",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ro",
+      "path": "glyphs/ligature/ro/ro_001.png",
+      "ink_pixels": 182
+    },
+    {
+      "field_id": "p2_ligature_045",
+      "page": 2,
+      "kind": "ligature",
+      "label": "me",
+      "path": "glyphs/ligature/me/me_001.png",
+      "ink_pixels": 266
+    },
+    {
+      "field_id": "p2_ligature_046",
+      "page": 2,
+      "kind": "ligature",
+      "label": "nt",
+      "path": "glyphs/ligature/nt/nt_001.png",
+      "ink_pixels": 241
+    },
+    {
+      "field_id": "p2_ligature_047",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ing",
+      "path": "glyphs/ligature/ing/ing_001.png",
+      "ink_pixels": 314
+    },
+    {
+      "field_id": "p2_ligature_048",
+      "page": 2,
+      "kind": "ligature",
+      "label": "ion",
+      "path": "glyphs/ligature/ion/ion_001.png",
+      "ink_pixels": 247
+    },
+    {
+      "field_id": "p2_word_001",
+      "page": 2,
+      "kind": "word",
+      "label": "HELLO",
+      "path": "glyphs/word/hello/hello_001.png",
+      "ink_pixels": 807
+    },
+    {
+      "field_id": "p2_word_002",
+      "page": 2,
+      "kind": "word",
+      "label": "hello",
+      "path": "glyphs/word/hello/hello_001.png",
+      "ink_pixels": 541
+    },
+    {
+      "field_id": "p2_word_003",
+      "page": 2,
+      "kind": "word",
+      "label": "the",
+      "path": "glyphs/word/the/the_001.png",
+      "ink_pixels": 399
+    },
+    {
+      "field_id": "p2_word_004",
+      "page": 2,
+      "kind": "word",
+      "label": "and",
+      "path": "glyphs/word/and/and_001.png",
+      "ink_pixels": 362
+    },
+    {
+      "field_id": "p2_word_005",
+      "page": 2,
+      "kind": "word",
+      "label": "this",
+      "path": "glyphs/word/this/this_001.png",
+      "ink_pixels": 585
+    },
+    {
+      "field_id": "p2_word_006",
+      "page": 2,
+      "kind": "word",
+      "label": "that",
+      "path": "glyphs/word/that/that_001.png",
+      "ink_pixels": 668
+    },
+    {
+      "field_id": "p2_word_007",
+      "page": 2,
+      "kind": "word",
+      "label": "with",
+      "path": "glyphs/word/with/with_001.png",
+      "ink_pixels": 506
+    },
+    {
+      "field_id": "p2_word_008",
+      "page": 2,
+      "kind": "word",
+      "label": "from",
+      "path": "glyphs/word/from/from_001.png",
+      "ink_pixels": 464
+    },
+    {
+      "field_id": "p2_word_009",
+      "page": 2,
+      "kind": "word",
+      "label": "there",
+      "path": "glyphs/word/there/there_001.png",
+      "ink_pixels": 641
+    },
+    {
+      "field_id": "p2_word_010",
+      "page": 2,
+      "kind": "word",
+      "label": "which",
+      "path": "glyphs/word/which/which_001.png",
+      "ink_pixels": 511
+    },
+    {
+      "field_id": "p2_word_011",
+      "page": 2,
+      "kind": "word",
+      "label": "because",
+      "path": "glyphs/word/because/because_001.png",
+      "ink_pixels": 761
+    },
+    {
+      "field_id": "p2_word_012",
+      "page": 2,
+      "kind": "word",
+      "label": "however",
+      "path": "glyphs/word/however/however_001.png",
+      "ink_pixels": 732
+    },
+    {
+      "field_id": "p2_word_013",
+      "page": 2,
+      "kind": "word",
+      "label": "motion",
+      "path": "glyphs/word/motion/motion_001.png",
+      "ink_pixels": 668
+    },
+    {
+      "field_id": "p2_word_014",
+      "page": 2,
+      "kind": "word",
+      "label": "force",
+      "path": "glyphs/word/force/force_001.png",
+      "ink_pixels": 516
+    },
+    {
+      "field_id": "p2_word_015",
+      "page": 2,
+      "kind": "word",
+      "label": "energy",
+      "path": "glyphs/word/energy/energy_001.png",
+      "ink_pixels": 746
+    },
+    {
+      "field_id": "p2_word_016",
+      "page": 2,
+      "kind": "word",
+      "label": "writing",
+      "path": "glyphs/word/writing/writing_001.png",
+      "ink_pixels": 814
+    },
+    {
+      "field_id": "p2_word_017",
+      "page": 2,
+      "kind": "word",
+      "label": "quickly",
+      "path": "glyphs/word/quickly/quickly_001.png",
+      "ink_pixels": 851
+    },
+    {
+      "field_id": "p2_word_018",
+      "page": 2,
+      "kind": "word",
+      "label": "usually",
+      "path": "glyphs/word/usually/usually_001.png",
+      "ink_pixels": 789
+    },
+    {
+      "field_id": "p2_word_019",
+      "page": 2,
+      "kind": "word",
+      "label": "sample",
+      "path": "glyphs/word/sample/sample_001.png",
+      "ink_pixels": 584
+    },
+    {
+      "field_id": "p2_word_020",
+      "page": 2,
+      "kind": "word",
+      "label": "natural",
+      "path": "glyphs/word/natural/natural_001.png",
+      "ink_pixels": 708
+    },
+    {
+      "field_id": "p2_word_021",
+      "page": 2,
+      "kind": "word",
+      "label": "notes",
+      "path": "glyphs/word/notes/notes_001.png",
+      "ink_pixels": 544
+    },
+    {
+      "field_id": "p2_word_022",
+      "page": 2,
+      "kind": "word",
+      "label": "class",
+      "path": "glyphs/word/class/class_001.png",
+      "ink_pixels": 398
+    },
+    {
+      "field_id": "p2_word_023",
+      "page": 2,
+      "kind": "word",
+      "label": "paper",
+      "path": "glyphs/word/paper/paper_001.png",
+      "ink_pixels": 650
+    },
+    {
+      "field_id": "p2_word_024",
+      "page": 2,
+      "kind": "word",
+      "label": "today",
+      "path": "glyphs/word/today/today_001.png",
+      "ink_pixels": 738
+    },
+    {
+      "field_id": "p2_word_025",
+      "page": 2,
+      "kind": "word",
+      "label": "object",
+      "path": "glyphs/word/object/object_001.png",
+      "ink_pixels": 730
+    },
+    {
+      "field_id": "p2_word_026",
+      "page": 2,
+      "kind": "word",
+      "label": "change",
+      "path": "glyphs/word/change/change_001.png",
+      "ink_pixels": 737
+    },
+    {
+      "field_id": "p2_word_027",
+      "page": 2,
+      "kind": "word",
+      "label": "first",
+      "path": "glyphs/word/first/first_001.png",
+      "ink_pixels": 529
+    },
+    {
+      "field_id": "p2_word_028",
+      "page": 2,
+      "kind": "word",
+      "label": "second",
+      "path": "glyphs/word/second/second_001.png",
+      "ink_pixels": 563
+    },
+    {
+      "field_id": "p2_word_029",
+      "page": 2,
+      "kind": "word",
+      "label": "system",
+      "path": "glyphs/word/system/system_001.png",
+      "ink_pixels": 710
+    },
+    {
+      "field_id": "p2_word_030",
+      "page": 2,
+      "kind": "word",
+      "label": "between",
+      "path": "glyphs/word/between/between_001.png",
+      "ink_pixels": 798
+    },
+    {
+      "field_id": "p2_word_031",
+      "page": 2,
+      "kind": "word",
+      "label": "important",
+      "path": "glyphs/word/important/important_001.png",
+      "ink_pixels": 928
+    },
+    {
+      "field_id": "p2_word_032",
+      "page": 2,
+      "kind": "word",
+      "label": "therefore",
+      "path": "glyphs/word/therefore/therefore_001.png",
+      "ink_pixels": 949
+    },
+    {
+      "field_id": "p2_phrase_001",
+      "page": 2,
+      "kind": "phrase",
+      "label": "hello there",
+      "path": "glyphs/phrase/hello_there/hello_there_001.png",
+      "ink_pixels": 1137
+    },
+    {
+      "field_id": "p2_phrase_002",
+      "page": 2,
+      "kind": "phrase",
+      "label": "quick notes",
+      "path": "glyphs/phrase/quick_notes/quick_notes_001.png",
+      "ink_pixels": 1082
+    },
+    {
+      "field_id": "p2_phrase_003",
+      "page": 2,
+      "kind": "phrase",
+      "label": "in class",
+      "path": "glyphs/phrase/in_class/in_class_001.png",
+      "ink_pixels": 633
+    },
+    {
+      "field_id": "p2_phrase_004",
+      "page": 2,
+      "kind": "phrase",
+      "label": "because of this",
+      "path": "glyphs/phrase/because_of_this/because_of_this_001.png",
+      "ink_pixels": 1018
+    },
+    {
+      "field_id": "p2_phrase_005",
+      "page": 2,
+      "kind": "phrase",
+      "label": "motion changes",
+      "path": "glyphs/phrase/motion_changes/motion_changes_001.png",
+      "ink_pixels": 1482
+    },
+    {
+      "field_id": "p2_phrase_006",
+      "page": 2,
+      "kind": "phrase",
+      "label": "write naturally",
+      "path": "glyphs/phrase/write_naturally/write_naturally_001.png",
+      "ink_pixels": 1529
+    },
+    {
+      "field_id": "p2_phrase_007",
+      "page": 2,
+      "kind": "phrase",
+      "label": "from left to right",
+      "path": "glyphs/phrase/from_left_to_right/from_left_to_right_001.png",
+      "ink_pixels": 1921
+    },
+    {
+      "field_id": "p2_phrase_008",
+      "page": 2,
+      "kind": "phrase",
+      "label": "this is a sample",
+      "path": "glyphs/phrase/this_is_a_sample/this_is_a_sample_001.png",
+      "ink_pixels": 1207
+    },
+    {
+      "field_id": "p2_sentence_001",
+      "page": 2,
+      "kind": "sentence",
+      "label": "The quick brown fox jumps over the lazy dog.",
+      "path": "glyphs/sentence/the_quick_brown_fox_jumps_over_the_lazy_dog/the_quick_brown_fox_jumps_over_the_lazy_dog_001.png",
+      "ink_pixels": 3476
+    },
+    {
+      "field_id": "p2_sentence_002",
+      "page": 2,
+      "kind": "sentence",
+      "label": "Hello, this is a sample of my natural handwriting.",
+      "path": "glyphs/sentence/hello_this_is_a_sample_of_my_natural_handwriting/hello_this_is_a_sample_of_my_natural_handwriting_001.png",
+      "ink_pixels": 4464
+    },
+    {
+      "field_id": "p2_sentence_003",
+      "page": 2,
+      "kind": "sentence",
+      "label": "I usually write quickly when taking notes in class.",
+      "path": "glyphs/sentence/i_usually_write_quickly_when_taking_notes_in_class/i_usually_write_quickly_when_taking_notes_in_class_001.png",
+      "ink_pixels": 4143
+    }
+  ],
+  "skipped": []
+}

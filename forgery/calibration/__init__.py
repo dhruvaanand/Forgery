@@ -1,0 +1,2 @@
+"""Handwriting calibration template generation."""
+

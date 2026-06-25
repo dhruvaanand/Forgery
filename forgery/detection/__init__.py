@@ -1,0 +1,2 @@
+"""Notebook image detection modules."""
+

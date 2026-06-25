@@ -1,0 +1,9 @@
+{
+  "rejected_field_ids": [
+    "p1_uppercase_039,",
+    "p1_digit_018",
+    "p1_lowercase_016",
+    "p1_lowercase_059"
+  ],
+  "notes": "Add bad crop field_id values here. The renderer will skip them."
+}

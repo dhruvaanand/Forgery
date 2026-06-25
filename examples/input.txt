@@ -1,0 +1,23 @@
+Newton's first law states that an object remains at rest or continues moving in a straight line with constant speed unless an external force acts on it. This idea is also called the law of inertia. Inertia means that matter resists changes in its motion, so a book on a table stays still, and a rolling ball keeps moving until friction, air resistance, or another force slows it down.
+
+Newton's second law explains how force, mass, and acceleration are related. The equation is force equals mass times acceleration. If the same force is applied to two objects, the lighter object accelerates more than the heavier object. This is why an empty cart is easier to push than a cart full of books. The direction of the acceleration is the same as the direction of the net force.
+
+Newton's third law says that for every action there is an equal and opposite reaction. When a person pushes against a wall, the wall pushes back with the same amount of force in the opposite direction. This does not mean the forces cancel out, because they act on different objects. The person feels the reaction force from the wall, while the wall receives the push from the person.
+
+These laws are useful because they connect everyday observations to a simple model of motion. They explain why seat belts matter, why rockets move upward when exhaust gases are pushed downward, and why objects do not change their motion without a cause. In real situations there are usually many forces acting at the same time, so the first step is to identify all of them and find the net force.
+
+For example, a notebook resting on a desk has gravity pulling it downward and the desk pushing it upward. Since these forces balance, the notebook does not accelerate. If someone pushes the notebook sideways, friction opposes the motion. If the push is stronger than friction, the notebook starts moving. Once the push stops, friction slows it down again until it comes to rest.
+
+The important habit is to separate what is happening from why it is happening. Motion describes position, speed, and direction. Forces explain changes in that motion. A clear diagram helps because it shows each force separately before the equations are used.
+
+A free body diagram is a simple sketch that represents an object as a dot or box and shows every force acting on it with arrows. The length of each arrow can suggest the size of the force, and the direction of the arrow shows where the force acts. Common forces include gravity, normal force, friction, tension, air resistance, and applied force. Once the forces are drawn, they can be grouped into horizontal and vertical components.
+
+Balanced forces produce no acceleration. This does not always mean the object is not moving. It can also mean the object is moving at a constant velocity. Unbalanced forces produce acceleration, which may change the speed, direction, or both. This distinction is important because motion can continue even when the net force is zero.
+
+Friction usually acts opposite the direction of motion or attempted motion. Static friction prevents an object from starting to slide, while kinetic friction acts after sliding has begun. On rough surfaces friction is larger, and on smooth surfaces it is smaller. In many basic problems friction is ignored to make the situation easier, but in real life it is almost always present.
+
+Momentum is another useful idea. Momentum depends on mass and velocity. A heavy object moving slowly can have the same momentum as a light object moving quickly. During collisions, total momentum is conserved if no external force acts on the system. This helps explain why collisions, rebounds, and explosions can be analyzed even when the forces during impact are complicated.
+
+Energy gives a different way to study motion. Kinetic energy is the energy of motion, and potential energy is stored energy due to position or arrangement. When a ball falls, gravitational potential energy is converted into kinetic energy. If there is no friction or air resistance, the total mechanical energy stays constant. If energy seems to disappear, it has usually changed into heat, sound, or deformation.
+
+The main goal in mechanics is not to memorize formulas, but to choose the right model for the situation. If the question asks why motion changes, use forces. If it asks about a collision, use momentum. If it asks about height, speed, or work, energy may be simpler. Good problem solving starts by writing what is known, drawing the situation, choosing the principle, and checking whether the answer makes physical sense.
